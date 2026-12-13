@@ -30,6 +30,7 @@ $user  = jwt_read($token);                 // array, o null si es inválido/cadu
 > [!NOTE]
 [Versión en inglés aquí](README.MD)
 
+
 ![](img/logo.svg)
 ---
 `título:` PHP JWT [`SimPIL`] 16/11/26\
