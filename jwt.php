@@ -7,8 +7,10 @@
 require_once 'vendor/autoload.php';
 require_once 'config.php';
 
+
 use Firebase\JWT\JWT;
 use Firebase\JWT\Key;
+
 
 function jwt_create(array $data): string
 {
